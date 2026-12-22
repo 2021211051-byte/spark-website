@@ -4,7 +4,7 @@
 .forum { padding-top: 140px; padding-bottom: 80px; min-height: 70vh; }
 
 /* ---------- 导航栏用户区 ---------- */
-.nav-user { color: #fff; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; }
+.nav-user { color: #fff; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; font-size: 14px; }
 .navbar.scrolled { background: var(--dark); }
 .nav-links a { cursor: pointer; }
 
@@ -16,7 +16,7 @@
   padding: 1px 10px;
   margin-right: 8px;
   border-radius: 4px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: 1px;
   vertical-align: middle;
@@ -100,7 +100,7 @@
 .post-card:hover { transform: translateX(4px); box-shadow: 0 4px 16px rgba(26, 24, 22, .08); }
 .post-card h3 { font-size: 19px; margin-bottom: 6px; }
 .post-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 13px; color: var(--gray); }
-.post-meta .author { font-weight: 700; color: var(--dark-2); }
+.post-meta .author { font-weight: 700; color: var(--dark-2); font-size: 14px; }
 .post-meta .reply-count { margin-left: auto; }
 .empty { color: var(--gray); padding: 40px 0; text-align: center; }
 
