@@ -14,3 +14,9 @@ admin-seed.json
 # 本地 wrangler 密钥与状态
 .dev.vars
 .wrangler/
+
+# 账号备忘（勿提交）
+accounts.local.txt
+
+# Workers 部署暂存目录
+.deploy-static/

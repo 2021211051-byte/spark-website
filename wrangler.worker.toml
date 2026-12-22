@@ -1,0 +1,19 @@
+name = "spark-website"
+main = "workers/worker-entry.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+# 直接接管域名；依赖 zone 已接入 Cloudflare 且 DNS 记录为已代理状态
+routes = [
+  { pattern = "serverpark.top/*", zone_name = "serverpark.top" },
+]
+
+# 静态资源目录由部署脚本生成（只含公开文件，绝不放 data/ 与密码文件）
+[assets]
+directory = "./.deploy-static"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "spark-forum"
+database_id = "82abcc1d-0124-4418-9486-9d94bbba5ffc"
