@@ -10,3 +10,7 @@ data/
 
 # 管理员初始账号（含密码，勿提交）
 admin-seed.json
+
+# 本地 wrangler 密钥与状态
+.dev.vars
+.wrangler/
