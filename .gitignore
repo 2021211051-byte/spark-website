@@ -4,3 +4,9 @@ Thumbs.db
 
 # 临时文件
 *.log
+
+# 论坛数据（账号与帖子，勿提交）
+data/
+
+# 管理员初始账号（含密码，勿提交）
+admin-seed.json

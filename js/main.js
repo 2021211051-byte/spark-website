@@ -24,6 +24,7 @@
   $("#nav-gallery").textContent = SITE.nav.gallery;
   $("#nav-hardware").textContent = SITE.nav.hardware;
   $("#nav-team").textContent = SITE.nav.team;
+  $("#nav-forum").textContent = SITE.nav.forum;
   $("#nav-map").textContent = SITE.nav.map;
   $("#nav-join").textContent = SITE.nav.join;
 

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>论坛 · SPARK 火花服</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/forum.css">
+</head>
+<body>
+
+  <nav class="navbar scrolled" id="navbar">
+    <a class="nav-brand" href="index.html">
+      <img src="assets/icon.png" alt="SPARK">
+      <span>SPARK<small>火花服</small></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="菜单">☰</button>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html#about">关于我们</a>
+      <a href="index.html#gallery">画廊</a>
+      <a href="index.html#hardware">硬件支持</a>
+      <a href="index.html#team">成员列表</a>
+      <a href="forum.html" class="nav-cta">论坛</a>
+      <a href="#" id="nav-auth">登录 / 注册</a>
+      <span class="nav-user" id="nav-user" hidden></span>
+      <a href="#" id="nav-logout" hidden>退出</a>
+    </div>
+  </nav>
+
+  <main class="forum container">
+    <p class="section-tag">FORUM</p>
+    <h2>火花论坛</h2>
+    <p class="section-sub">分享建筑与生电的点点滴滴</p>
+
+    <!-- 登录 / 注册 -->
+    <div class="auth-card" id="auth-card" hidden>
+      <div class="auth-tabs">
+        <button id="tab-login" class="active" type="button">登录</button>
+        <button id="tab-register" type="button">注册</button>
+      </div>
+      <input id="auth-username" placeholder="用户名" maxlength="20" autocomplete="username">
+      <input id="auth-password" type="password" placeholder="密码（至少 6 位）" autocomplete="current-password">
+      <button class="btn btn-solid" id="auth-submit" type="button">登录</button>
+      <p class="auth-error" id="auth-error"></p>
+    </div>
+
+    <!-- 发帖 -->
+    <div class="new-post" id="new-post" hidden>
+      <input id="post-title" placeholder="标题（最多 100 字）" maxlength="100">
+      <textarea id="post-content" placeholder="说点什么……" rows="4"></textarea>
+      <button class="btn btn-solid" id="post-submit" type="button">发布</button>
+      <p class="auth-error" id="post-error"></p>
+    </div>
+    <p class="login-hint" id="login-hint">发帖和回复需要先 <a href="#" id="hint-login">登录 / 注册</a>，游客可以浏览所有帖子。</p>
+
+    <!-- 管理员面板 -->
+    <div class="admin-panel" id="admin-panel" hidden>
+      <h3>账号管理 <small>管理员可授予 SPARK 成员标签；账号不可注销</small></h3>
+      <table>
+        <thead><tr><th>用户名</th><th>身份</th><th>注册时间</th><th>SPARK 标签</th></tr></thead>
+        <tbody id="admin-users"></tbody>
+      </table>
+    </div>
+
+    <!-- 帖子列表 -->
+    <div id="post-list" class="post-list"></div>
+
+    <!-- 帖子详情 -->
+    <div id="post-detail" hidden>
+      <a href="#" id="back-to-list">← 返回列表</a>
+      <article class="post-full">
+        <h3 id="detail-title"></h3>
+        <p class="post-meta" id="detail-meta"></p>
+        <p class="post-content" id="detail-content"></p>
+      </article>
+      <div id="reply-list"></div>
+      <div class="new-post" id="new-reply" hidden>
+        <textarea id="reply-content" placeholder="写下你的回复……" rows="3"></textarea>
+        <button class="btn btn-solid" id="reply-submit" type="button">回复</button>
+        <p class="auth-error" id="reply-error"></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-logo"><img src="assets/logo.png" alt="SPARK"></div>
+      <div class="footer-info">
+        <h3>SPARK 火花服</h3>
+        <p>官网设计 / SPARK 团队</p>
+        <p>QQ 群：115992682</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/forum.js"></script>
+</body>
+</html>

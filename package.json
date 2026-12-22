@@ -1,0 +1,11 @@
+{
+  "name": "spark-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SPARK 火花服官网 + 论坛（零依赖 Node 后端）",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
